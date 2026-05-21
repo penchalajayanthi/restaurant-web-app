@@ -81,3 +81,27 @@ JWT_SECRET=your_secret_key
 ## Author
 
 Penchala Jayanthi
+
+## Screenshots
+
+### Home Page
+(screenshots/home.png,home1.png,home2.png,home3.png)
+
+### Register Page
+(screenshots/register.png)
+
+### Login Page
+(screenshots/login.png)
+
+### Order page
+(screenshots/order.png)
+
+### Cart Page
+(screenshots/cart.png)
+
+### payment 
+(screenshots/payment.png)
+
+### logout
+(screenshots/logout.png)
+
