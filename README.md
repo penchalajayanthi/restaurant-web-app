@@ -58,7 +58,7 @@ npm start
 ```bash
 cd backend
 npm install
-npm run dev
+node server.js
 ```
 
 ## Environment Variables
